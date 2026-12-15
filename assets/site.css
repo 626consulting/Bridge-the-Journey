@@ -68,3 +68,14 @@ main{padding-top:clamp(14px,2vw,28px)}
 .newsletter{background:var(--mist);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:22px}
 .copy .newsletter p{margin:0 0 12px}
 @media(max-width:640px){.offering-card{padding:13px}.newsletter{padding:16px}.offering-actions .button{width:auto}}
+
+/* Align the lower About sections with the profile column. */
+.subpage .about-layout,.subpage .about-extras{max-width:1280px;display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,300px);gap:clamp(24px,4vw,60px);align-items:start;margin-left:auto;margin-right:auto}
+.subpage .about-content .copy,.subpage .about-extras .copy{max-width:none}
+.subpage .about-extras{margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.about-extras .practice-offerings{margin:0;padding:0;border:0}
+.about-extras .newsletter{margin:0}
+.about-extras .offering-card p{font-size:15px;line-height:1.5;margin:0;color:var(--muted)}
+.about-extras .offering-card strong{display:block;color:var(--deep);margin-bottom:4px}
+.about-extras .newsletter .button{width:auto;max-width:100%}
+@media(max-width:800px){.subpage .about-layout,.subpage .about-extras{grid-template-columns:1fr;gap:20px}.subpage .about-layout .profile{max-width:300px;margin:0}.subpage .about-extras{margin-top:24px}}
