@@ -51,3 +51,7 @@ main{padding-top:clamp(14px,2vw,28px)}
 @media(max-width:640px){.hero{min-height:0;padding:24px 18px}.hero h2{font-size:clamp(30px,8vw,42px)}.hero .actions{flex-direction:row;align-items:center}.hero .button{width:auto;max-width:100%;min-height:42px;padding:9px 13px;font-size:14px}.section-cards{gap:9px}.section-card{padding:12px;border-radius:13px}.section-card h3{font-size:18px}.section-card p{font-size:13px}.card-icon{width:32px;height:32px;margin-bottom:7px}.card-icon svg{width:18px;height:18px}.card-link{font-size:12px}.subpage .section{padding:20px 5px}.subpage .services,.subpage .location{padding:22px 15px}}
 @media(max-width:340px){.section-cards{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.section-card{transition:none;transform:none!important}}
+
+.brand-mark{position:relative}
+.brand-fallback{font:700 17px/1 Georgia,serif;color:var(--deep);letter-spacing:-.05em}
+.brand-mark img{position:absolute;inset:3px;margin:auto;opacity:0;background:var(--cream)}
