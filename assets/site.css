@@ -79,3 +79,10 @@ main{padding-top:clamp(14px,2vw,28px)}
 .about-extras .offering-card strong{display:block;color:var(--deep);margin-bottom:4px}
 .about-extras .newsletter .button{width:auto;max-width:100%}
 @media(max-width:800px){.subpage .about-layout,.subpage .about-extras{grid-template-columns:1fr;gap:20px}.subpage .about-layout .profile{max-width:300px;margin:0}.subpage .about-extras{margin-top:24px}}
+
+.subpage .about-sidebar{display:grid;gap:16px;min-width:0}
+.subpage .about-sidebar .newsletter{margin:0}
+.subpage .about-sidebar .newsletter .button{width:100%;padding-inline:12px}
+.subpage .about-extras{display:block}
+.subpage .about-extras .offerings-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:640px){.subpage .about-extras .offerings-grid{grid-template-columns:1fr}.subpage .about-sidebar .newsletter .button{width:auto}}
